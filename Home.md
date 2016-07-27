@@ -1,0 +1,2 @@
+Welcome to the SpringRemoteService wiki!
+该项目主要用于展示各种远程调用方式的使用，包括RMI、Hessian、Burlap、HttpInvoker、JAX-WS等方式与Spring进行整合实现远程调用。为分布式应用提供访问的接口与服务。
